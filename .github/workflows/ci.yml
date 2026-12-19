@@ -79,7 +79,7 @@ jobs:
 
       - uses: lukka/get-cmake@latest
 
-      - uses: lukka/run-vcpkg@v11.6
+      - uses: lukka/run-vcpkg@v11.7
         with:
           vcpkgConfigurationJsonGlob: "vcpkg-configuration.json"
 
@@ -138,7 +138,7 @@ jobs:
 
       - uses: lukka/get-cmake@latest
 
-      - uses: lukka/run-vcpkg@v11.6
+      - uses: lukka/run-vcpkg@v11.7
         with:
           vcpkgConfigurationJsonGlob: "**/usage//consume-component-${{ matrix.component }}/vcpkg-configuration.json"
 
